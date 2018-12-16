@@ -1,5 +1,9 @@
 # Intro
 Welcome to Ridhvl2, the successor to Ridhvl(1) that's geared towards program readability and improved user-friendliness.
+<p align="center">
+  <img src="https://github.com/osreboot/Ridhvl2/blob/master/res/RIDHVL2.png" width="384" height="384" alt="Ridhvl2">
+</p>
+
 # Contents
 ### Eclipse Workspace Configuration
 Learn how to pull Ridhvl2 and set up the necessary static imports.
