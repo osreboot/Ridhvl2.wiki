@@ -1,0 +1,11 @@
+# Intro
+Welcome to Ridhvl2, the successor to Ridhvl(1) that's geared towards program readability and improved user-friendliness.
+# Contents
+### Eclipse Workspace Configuration
+Learn how to pull Ridhvl2 and set up the necessary static imports.
+***
+### Eclipse Project Configuration
+Learn how to update Ridhvl2 and create a project that implements Ridhvl2.
+***
+### Drawing in Ridhvl2
+Learn how to draw screen graphics in Ridhvl2.
