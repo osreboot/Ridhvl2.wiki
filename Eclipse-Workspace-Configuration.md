@@ -70,4 +70,4 @@ Ridhvl2 is designed to have a single class imported statically. It is _highly_ r
 <img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/I_3_II_StaticImport.PNG width="420">
 </p>
 
-Congratulations! You're ready to start using Ridhvl2!
+Congratulations! You're ready to create your first Ridhvl2 project!
