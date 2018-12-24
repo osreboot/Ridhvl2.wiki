@@ -59,3 +59,9 @@ _If the project can't be selected then something went wrong during the cloning p
 Congratulations! You're ready to start using Ridhvl2!
 
 ## 3. Configuring Static Imports
+
+Ridhvl2 is designed to have a single class imported statically. It is _highly_ recommended that you configure Eclipse to recognize this static import. Doing so will save you an enormous amount of unnecessary typing and ensure that you have the most streamlined experience possible.
+
+**I.** Navigate in the top toolbar `Window` > `Preferences` > `Java` > `Editor` > `Content Assist` > `Favorites`.
+
+**II.** Click on `New Type` and paste the following line: `com.osreboot.ridhvl2.HvlStatics`.
