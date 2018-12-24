@@ -20,6 +20,6 @@ You'll need basic Java knowledge to use Ridhvl2. Anything project-specific will 
 
 I keep this view staged at the bottom of my Eclipse editor, but wherever you choose is fine.
 
-## 2. Pulling Ridhvl2
+## 2. Cloning Ridhvl2
 
 ## 3. Configuring Static Imports
