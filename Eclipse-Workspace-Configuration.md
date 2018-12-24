@@ -64,4 +64,4 @@ Ridhvl2 is designed to have a single class imported statically. It is _highly_ r
 
 **I.** Navigate in the top toolbar `Window` > `Preferences` > `Java` > `Editor` > `Content Assist` > `Favorites`.
 
-**II.** Click on `New Type` and paste the following line: `com.osreboot.ridhvl2.HvlStatics`.
+**II.** Click on `New Type` and paste the following line: `com.osreboot.ridhvl2.HvlStatics`
