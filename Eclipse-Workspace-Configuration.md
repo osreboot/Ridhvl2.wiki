@@ -12,10 +12,12 @@ You'll need basic Java knowledge to use Ridhvl2. Anything project-specific will 
 <img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/1_1_II_Workspace.PNG width="450">
 </p>
 
-**III.** Close the `Welcome` tab. Navigate in the top toolbar `Window` > `Show View` > `Other`. From the `Show View` window, choose `Git`>`Git Repositories`. You should now have a `Git Repositories` view. _I keep this staged at the bottom of my Eclipse editor, but wherever you choose is fine._
+**III.** Close the `Welcome` tab. Navigate in the top toolbar `Window` > `Show View` > `Other`. From the `Show View` window, choose `Git`>`Git Repositories`. You should now have a `Git Repositories` view.
 
 <p align="center">
 <img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/1_1_III_GitRepositoriesView.PNG>
 </p>
+
+I keep this view staged at the bottom of my Eclipse editor, but wherever you choose is fine.
 
 ## 2. Pulling Ridhvl2
