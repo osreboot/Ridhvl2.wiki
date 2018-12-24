@@ -6,7 +6,7 @@ You'll need basic Java knowledge to use Ridhvl2. Anything project-specific will 
 **I.** Install [Java 8](https://www.oracle.com/technetwork/java/javase/downloads/index.html) and the latest version
  of [Eclipse](https://www.eclipse.org/downloads/). Make sure your version of Eclipse comes with EGit (generally the standard).
 
-**II.** Choose a destination for your Eclipse workspace. _This is where all your projects will be stored._
+**II.** Choose a destination for your Eclipse workspace. This is where all your projects will be stored.
 
 <p align="center">
 <img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/1_1_II_Workspace.PNG width="450">
@@ -15,7 +15,7 @@ You'll need basic Java knowledge to use Ridhvl2. Anything project-specific will 
 **III.** Close the `Welcome` tab. Navigate in the top toolbar `Window` > `Show View` > `Other`. From the `Show View` window, choose `Git`>`Git Repositories`. You should now have a `Git Repositories` view.
 
 <p align="center">
-<img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/1_1_III_GitRepositoriesView.PNG>
+<img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/1_1_III_GitRepositoriesView.PNG width="650">
 </p>
 
 I keep this view staged at the bottom of my Eclipse editor, but wherever you choose is fine.
