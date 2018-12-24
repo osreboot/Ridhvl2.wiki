@@ -30,6 +30,10 @@ You'll need to clone Ridhvl2 to get a local version to use in your projects. Rid
 
 The `Host` and `Repository path` text fields should be automatically filled. You'll need to enter your GitHub username and password into the `Authentication` section of this window.
 
+<p align="center">
+<img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/1_2_II_CloneSource.PNG width="450">
+</p>
+
 **III.** Click `Next` twice until you get to the `Local Destination` section. This is where you choose a directory to store your local version of Ridhvl2. Click `Browse`, choose a location outside of your Eclipse workspace and then click `Finish`.
 
 <p align="center">
