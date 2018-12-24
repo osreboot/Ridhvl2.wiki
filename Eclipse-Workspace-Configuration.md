@@ -30,6 +30,6 @@ You'll need to clone the master branch of Ridhvl2 so you can have a local versio
 
 The `Host` and `Repository path` text fields should be automatically filled. You'll need to enter your GitHub username and password into the `Authentication` section of this window.
 
-**III.** Click `Next` twice until you get to the `Local Destination` section. This is where you choose a directory to store your local Ridhvl2 version in. Choose a location outside of your Eclipse workspace and click `Finish`.
+**III.** Click `Next` twice until you get to the `Local Destination` section. This is where you choose a directory to store your local version of Ridhvl2. Choose a location outside of your Eclipse workspace and click `Finish`.
 
 ## 3. Configuring Static Imports
