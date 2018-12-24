@@ -26,7 +26,7 @@ You'll need to clone Ridhvl2 to get a local version to use in your projects. Rid
 
 **I.** In the `Git Repositories` view, click on the button that says `Clone a Git Repository`.
 
-**II.** In the text field labeled `URI`, paste the following link: `https://github.com/osreboot/Ridhvl2.git`. 
+**II.** In the text field labeled `URI`, paste the following link: `https://github.com/osreboot/Ridhvl2.git`
 
 The `Host` and `Repository path` text fields should be automatically filled. You'll need to enter your GitHub username and password into the `Authentication` section of this window.
 
