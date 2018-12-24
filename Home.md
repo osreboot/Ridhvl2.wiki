@@ -1,10 +1,12 @@
 # Introduction
-Welcome to Ridhvl2, the successor to Ridhvl(1) that's geared towards improved program readability and efficiency.
+Welcome to Ridhvl2, the successor to Ridhvl(1) that's geared towards improved program readability and implementation efficiency.
 <p align="center">
   <img src="https://github.com/osreboot/Ridhvl2/blob/master/res/RIDHVL2.png" width="384" height="384" alt="Ridhvl2">
 </p>
 
 # Contents
+You'll need basic Java knowledge to use Ridhvl2. Anything project-specific will be explained in the necessary depth in this wiki. You should know how to use variables, if statements, loops and methods. The extent to which you choose to use custom objects, inheritance, statics, lambdas (etc.) is up to you. Ridhvl2 is designed to be beginner-friendly and only requires the basics, though more knowledge will always improve your programs.
+***
 ### [Eclipse Workspace Configuration](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Workspace-Configuration)
 Learn how to pull Ridhvl2 and set up the necessary static imports.
 ***
