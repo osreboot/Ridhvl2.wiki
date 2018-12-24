@@ -22,7 +22,7 @@ I keep this view staged at the bottom of my Eclipse editor, but wherever you cho
 
 ## 2. Cloning Ridhvl2
 
-You'll need to clone the master branch of Ridhvl2 so you can have a local version to use in your projects. Ridhvl2 doesn't use Maven or Gradle; users simply import the Eclipse project directly from the cloned repository.
+You'll need to clone Ridhvl2 to get a local version to use in your projects. Ridhvl2 doesn't use Maven or Gradle; users simply import the Eclipse project directly from the cloned repository.
 
 **I.** In the `Git Repositories` view, click on the button that says `Clone a Git Repository`.
 
@@ -30,6 +30,10 @@ You'll need to clone the master branch of Ridhvl2 so you can have a local versio
 
 The `Host` and `Repository path` text fields should be automatically filled. You'll need to enter your GitHub username and password into the `Authentication` section of this window.
 
-**III.** Click `Next` twice until you get to the `Local Destination` section. This is where you choose a directory to store your local version of Ridhvl2. Choose a location outside of your Eclipse workspace and click `Finish`.
+**III.** Click `Next` twice until you get to the `Local Destination` section. This is where you choose a directory to store your local version of Ridhvl2. Click `Browse`, choose a location outside of your Eclipse workspace and then click `Finish`.
+
+<p align="center">
+<img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/1_2_III_RepositoryDestination.PNG width="420">
+</p>
 
 ## 3. Configuring Static Imports
