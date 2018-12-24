@@ -5,7 +5,7 @@ Welcome to Ridhvl2, the successor to Ridhvl(1) that's geared towards improved pr
 </p>
 
 # Contents
-### Eclipse Workspace Configuration
+### [Eclipse Workspace Configuration](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Workspace-Configuration)
 Learn how to pull Ridhvl2 and set up the necessary static imports.
 ***
 ### Eclipse Project Configuration
