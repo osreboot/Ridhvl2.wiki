@@ -1,7 +1,7 @@
 ## 1. Introduction
 In this wiki we'll show you the fundamentals of Ridhvl2 using Eclipse and Java 8. We're using Eclipse Neon for the images in this wiki, however other versions of Eclipse should work just fine. 
 
-**I.** Install [Java 8](https://www.oracle.com/technetwork/java/javase/downloads/index.html) and the latest version
+**I.** Install [Java 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and the latest version
  of [Eclipse](https://www.eclipse.org/downloads/) (for Java developers). Make sure your version of Eclipse comes with EGit (generally the standard).
 
 **II.** Choose a destination for your Eclipse workspace. This is where all your projects will be stored.
