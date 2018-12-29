@@ -2,7 +2,7 @@
 
 In this wiki we'll show you the fundamentals of Ridhvl2 using Eclipse and Java 8. We're using Eclipse Neon for the images in this wiki, however other versions of Eclipse should work just fine.
 
-This section explains how to perform the initial Eclipse workspace setup. 
+This section explains how to perform the initial Eclipse workspace setup. This procedure must only be followed once and supports an unlimited number of Ridhvl2 projects.
 
 ## 1. Setting up Eclipse
 
