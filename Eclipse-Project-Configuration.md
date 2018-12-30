@@ -44,5 +44,13 @@ At this point we've created a standard Java project. Now we need to add Ridhvl2 
 <img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/2_2_VI_Ridhvl2BuildPath.PNG width="240">
 </p>
 
+**VIII.** Ensure `Ridhvl2` now appears in the `Projects`section of the `Java Build Path` page. Click `Apply` and then `OK`.
+
+<p align="center">
+<img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/2_2_VII_BuildPathPage.PNG width="460">
+</p>
+
+Congratulations! Your project is now set up. You're ready to begin writing code!
+
 ## 3. Writing the Main Class
 
