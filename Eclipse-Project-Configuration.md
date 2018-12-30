@@ -32,5 +32,17 @@ It's important to check for new Ridhvl2 updates before starting a project.
 
 At this point we've created a standard Java project. Now we need to add Ridhvl2 to the project's build path so we can use the features of Ridhvl2.
 
+**IV.** Right click on the new project in `Project Explorer`.
+
+**V.** Choose `Build Path` > `Configure Build Path...`.
+
+**VI.** In the `Java Build Path` section, select the `Projects` tab at the top.
+
+**VII.** Click `Add...`. Select `Ridhvl2` and click `OK`.
+
+<p align="center">
+<img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/2_2_VI_Ridhvl2BuildPath.PNG width="240">
+</p>
+
 ## 3. Writing the Main Class
 
