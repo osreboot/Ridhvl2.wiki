@@ -1,5 +1,11 @@
-## 1. Introduction
-## 2. Updating Ridhvl2
+## 0. Introduction
+
+_The following page assumes Ridhvl2 has already been cloned and imported as a workspace project. Learn how to do that on [this page](https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/2_2_II_Pull.PNG)._
+
+This section explains how to set up a Ridhvl2 project. This procedure must be repeated once for every new project.
+
+## 1. Updating Ridhvl2
+
 It's important to check for new Ridhvl2 updates before starting a project.
 
 **I.** Right click on the Ridhvl2 project in `Project Explorer`.
@@ -12,5 +18,9 @@ It's important to check for new Ridhvl2 updates before starting a project.
 
 **III.** Click `OK` in the dialog that opens. Your local version of Ridhvl2 is now up to date.
 
-## 3. Creating the Project
-## 4. Writing the Main Class
+## 2. Creating the Project
+
+
+
+## 3. Writing the Main Class
+
