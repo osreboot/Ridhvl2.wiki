@@ -20,7 +20,17 @@ It's important to check for new Ridhvl2 updates before starting a project.
 
 ## 2. Creating the Project
 
+**I.** Navigate in the top toolbar `File` > `New` > `Project`.
 
+**II.** In the `New Project` dialog select `Java` > `Java Project` from the `Wizards` list.
+
+**III.** Enter a name for your project and click `Finish`.
+
+<p align="center">
+<img src=https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/2_2_III_NewProject.PNG width="240">
+</p>
+
+At this point we've created a standard Java project. Now we need to add Ridhvl2 to the project's build path so we can use the features of Ridhvl2.
 
 ## 3. Writing the Main Class
 
