@@ -2,7 +2,7 @@
 
 _The following page assumes Ridhvl2 has already been cloned and imported as a workspace project. Learn how to do that on [this page](https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/2_2_II_Pull.PNG)._
 
-This section explains how to set up a Ridhvl2 project. This procedure must be repeated once for every new project.
+This section explains how to set up an Eclipse project that implements Ridhvl2 functionality. This procedure must be repeated once for every new project.
 
 ## 1. Updating Ridhvl2
 
