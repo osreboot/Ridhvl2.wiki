@@ -68,9 +68,9 @@ public class MyMainClass extends HvlTemplateI{
 }
 ```
 
-**III.** Create a constructor override. We don't need any arguments for this constructor override. You'll need to call the constructor of the parent class with the **super** call. Choose the parent class's constructor with only a single `HvlDisplay` argument, nothing else. You'll need to feed this **super** call a new instance of `HvlDisplay`. For this example we'll use a `HvlDisplayWindowed`.
+**III.** Create a constructor override. We don't need any arguments for this constructor override. You'll need to call the constructor of the parent class with the **super** call. Choose the parent class's constructor with only a single `HvlDisplay` argument, nothing else. You'll need to feed this **super** call a new instance of `HvlDisplay`. For this example we'll use a `HvlDisplayWindowed`. Let's supply reasonable arguments for `HvlDisplayWindowed` that describe the display for our program to use (in this case a 144Hz, 1280x720, non-resizable window titled "My Ridhvl Game Window").
 
-Your code should look similar to the following (supplying standard arguments for `HvlDisplayWindowed`):
+Your code should look similar to the following:
 
 ```java
 public class MyMainClass extends HvlTemplateI{
