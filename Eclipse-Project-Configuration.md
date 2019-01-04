@@ -54,3 +54,34 @@ Congratulations! Your project is now set up. You're ready to begin writing code!
 
 ## 3. Writing the Main Class
 
+Ridhvl2 is managed by creating an implementation of a single abstract class. You'll need to extend that class, override two timing methods and call the parent class's constructor. Everything else is handled behind the scenes by Ridhvl2.
+
+**I.** Create a new class by right clicking the project and selecting `New` > `Class`. Enter a name for your class and click `Finish`.
+
+_You'll need to select a_ `HvlTemplate` _to manage your program. In this example we'll use_ `HvlTemplateI` _("I" stands for "integrated") because it includes everything necessary to create a game._
+
+**II.** Add the **extends** declaration for `HvlTemplateI` to the class header. Your code should look similar to the following (excluding imports):
+
+```java
+public class MyMainClass extends HvlTemplateI{
+
+}
+```
+
+**III.** Create a constructor override. We don't need any arguments for this constructor override. You'll need to call the constructor of the parent class with the **super** call. Choose the parent class's constructor with only a single `HvlDisplay` argument, nothing else. You'll need to feed this **super** call a new instance of `HvlDisplay`.
+
+For this example we'll use a `HvlDisplayWindowed`. The arguments for `HvlDisplayWindowed`'s constructor are as follows:
+
+_HvlDisplayWindowed_(`[max refresh rate]`, `[window width]`, `[window height]`, `[window title]`, `[is window resizable]`)
+
+Your code should look similar to the following (supplying standard arguments for `HvlDisplayWindowed`, excluding imports):
+
+```java
+public class MyMainClass extends HvlTemplateI{
+
+	public MyMainClass() {
+		super(new HvlDisplayWindowed(144, 1280, 720, "My Ridhvl Game Window", false));
+	}
+
+}
+```
