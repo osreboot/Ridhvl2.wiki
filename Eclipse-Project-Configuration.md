@@ -100,7 +100,7 @@ There are many options when it comes to choosing an `HvlDisplay` implementation.
 
 **IV.** Insert the necessary method overrides. This is best done by hovering over the error on the class name and selecting `Add unimplemented methods`. This will create the `void initialize()` and `void update(float delta)` methods.
 
-<details><summary>Final Example Code Snippet</summary>
+<details><summary>Example Code Snippet</summary>
 <p>
 
 ***
@@ -131,3 +131,47 @@ public class MyMainClass extends HvlTemplateI{
 
 </details>
 <p>
+
+**V.** Create a main method that instantiates your new class. All you need to do is call the constructor you created, i.e. `new MyMainClass();`.
+
+<details><summary>Example Code Snippet</summary>
+<p>
+
+***
+
+Your code should look similar to the following:
+
+```java
+public class MyMainClass extends HvlTemplateI{
+
+	public static void main(String[] args) {
+		new MyMainClass();
+	}
+	
+	public MyMainClass() {
+		super(new HvlDisplayWindowed(144, 1280, 720, "My Ridhvl Game Window", false));
+	}
+
+	@Override
+	public void initialize() {
+		
+	}
+
+	@Override
+	public void update(float delta) {
+		
+	}
+
+}
+```
+
+***
+
+</details>
+<p>
+
+Congratulations! You've created a functioning Ridhvl2 program. You're ready to start drawing graphics!
+
+***
+
+Understanding this implementation of `HvlTemplateI` is crucial.
