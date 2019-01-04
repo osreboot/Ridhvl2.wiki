@@ -70,9 +70,21 @@ public class MyMainClass extends HvlTemplateI{
 
 **III.** Create a constructor override. We don't need any arguments for this constructor override. You'll need to call the constructor of the parent class with the **super** call. Choose the parent class's constructor with only a single `HvlDisplay` argument, nothing else. You'll need to feed this **super** call a new instance of `HvlDisplay`.
 
+<details><summary>More on HvlDisplay</summary>
+<p>
+
+***
+
 For this example we'll use a `HvlDisplayWindowed`. The arguments for `HvlDisplayWindowed`'s constructor are as follows:
 
 _HvlDisplayWindowed_(`[max refresh rate]`, `[window width]`, `[window height]`, `[window title]`, `[is window resizable]`)
+
+There are many options when it comes to choosing an `HvlDisplay` implementation. `HvlDisplayWindowed` also supports undecorated windows, and `HvlDisplayFullscreenAuto` automatically selects an appropriate fullscreen resolution supported by the user's system. In Eclipse, type `new HvlDisplay` and then press <kbd>Ctrl</kbd>+<kbd>Space</kbd> to see all available options.
+
+***
+
+</details>
+<p>
 
 Your code should look similar to the following (supplying standard arguments for `HvlDisplayWindowed`, excluding imports):
 
