@@ -176,9 +176,9 @@ Congratulations! You've created a functioning Ridhvl2 program. You're ready to s
 
 ## 3. Understanding the Template
 
-With `HvlTemplateI`, Ridhvl2 handles everything behind the scenes (creating the window, prepping the graphics engine, timing program updates, etc.). `void initialize()` and `void update(float delta)` are called automatically from within the template. You don't need to call them.
+With `HvlTemplateI`, Ridhvl2 handles everything behind the scenes (creating the window, prepping the graphics engine, timing program updates, etc.). `void initialize()` and `void update(float delta)` are called automatically from within the template. You don't need to call these methods.
 
-#### The Initialize Method
+### The Initialize Method
 
 `initialize` is run once on program startup. This method will run when the template constructor has been called, before the first `update` method is run.
 
@@ -186,4 +186,10 @@ This method should be used to load textures, sounds and other resources. This me
 
 _This will effectively function as the loading screen portion of your game, and all cpu-intensive operations should be placed here._
 
-#### The Update Method
+### The Update Method
+
+`update` is run repeatedly for the duration of the program lifespan. This method runs for the first time after `initialize` is run, and for the last time after `HvlTemplate.setExiting()` is called. The rate at which this method runs is specified by the program's `HvlDisplay`. The **float** `delta` argument is the number of seconds since the last `update` execution.
+
+This method should be used to draw graphics, play sounds and check for user inputs. This method should also be used to update all game logic and perform all program runtime actions.
+
+_This will effectively function as the core update loop of your game. This method should be as lightweight as possible to increase program performance._
