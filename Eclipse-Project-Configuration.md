@@ -54,7 +54,7 @@ Congratulations! Your project is now set up. You're ready to begin writing code!
 
 ## 3. Writing the Main Class
 
-Ridhvl2 is managed by creating an implementation of a single abstract class. You'll need to extend that class, override two timing methods and call the parent class's constructor. Everything else is handled behind the scenes by Ridhvl2.
+Ridhvl2 is accessed through a single abstract class. You'll need to extend that class, override two timing methods and call the parent class's constructor. Everything else is handled behind the scenes by Ridhvl2.
 
 **I.** Create a new class by right clicking the project and selecting `New` > `Class`. Enter a name for your class and click `Finish`.
 
