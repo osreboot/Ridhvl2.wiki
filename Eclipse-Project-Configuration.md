@@ -174,7 +174,7 @@ Congratulations! You've created a functioning Ridhvl2 program. You're ready to s
 
 ***
 
-## 3. Understanding the Template
+## 4. Understanding the Template
 
 With `HvlTemplateI`, Ridhvl2 handles everything behind the scenes (creating the window, prepping the graphics engine, timing program updates, etc.). `void initialize()` and `void update(float delta)` are called automatically from within the template. You don't need to call these methods.
 
