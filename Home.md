@@ -13,5 +13,5 @@ Learn how to pull Ridhvl2 and set up the necessary static imports.
 ### [Eclipse Project Configuration](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Project-Configuration)
 Learn how to update Ridhvl2 and create a project that implements Ridhvl2.
 ***
-### Drawing in Ridhvl2
+### [Drawing in Ridhvl2](https://github.com/osreboot/Ridhvl2/wiki/Drawing-in-Ridhvl2)
 Learn how to draw screen graphics in Ridhvl2.
