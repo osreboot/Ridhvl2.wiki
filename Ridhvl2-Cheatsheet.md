@@ -4,29 +4,29 @@ An explanation of all methods available in HvlStatics. This page is designed to 
 
 # Polygon
 ***
-**hvlQuad(float x, float y, float xl, float yl)**
+### _hvlQuad(float x, float y, float xl, float yl)_
 ***
-**hvlQuadc(float x, float y, float xl, float yl)**
+### _hvlQuadc(float x, float y, float xl, float yl)_
 ***
 # Painter
 ***
-**hvlColor(float rArg, float gArg, float bArg)**
+### _hvlColor(float rArg, float gArg, float bArg)_
 ***
-**hvlColor(float rArg, float gArg, float bArg, float aArg)**
+### _hvlColor(float rArg, float gArg, float bArg, float aArg)_
 ***
-**hvlColor(float vArg, float aArg)**
+### _hvlColor(float vArg, float aArg)_
 ***
-**hvlDraw(HvlPolygon polygonArg, Color colorArg)**
+### _hvlDraw(HvlPolygon polygonArg, Color colorArg)_
 ***
-**hvlDraw(HvlPolygon polygonArg, Texture textureArg)**
+### _hvlDraw(HvlPolygon polygonArg, Texture textureArg)_
 ***
-**hvlTranslate(float xArg, float yArg, HvlAction.A0 actionArg)**
+### _hvlTranslate(float xArg, float yArg, HvlAction.A0 actionArg)_
 ***
-**hvlRotate(float xArg, float yArg, float degreesArg, HvlAction.A0 actionArg)**
+### _hvlRotate(float xArg, float yArg, float degreesArg, HvlAction.A0 actionArg)_
 ***
 # Loader
 ***
-**hvlLoad(String pathArg)**
+### _hvlLoad(String pathArg)_
 ***
-**hvlTexture(int indexArg)**
+### _hvlTexture(int indexArg)_
 ***
