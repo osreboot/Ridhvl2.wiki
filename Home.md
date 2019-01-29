@@ -20,6 +20,6 @@ Learn how to draw screen graphics in Ridhvl2.
 ***
 ## Resources
 ***
-### [Ridhvl2 Cheatsheet](https://github.com/osreboot/Ridhvl2/wiki/Drawing-in-Ridhvl2)
+### [Ridhvl2 Cheatsheet](https://github.com/osreboot/Ridhvl2/wiki/Ridhvl2-Cheatsheet)
 HvlStatics method reference page.
 ***
