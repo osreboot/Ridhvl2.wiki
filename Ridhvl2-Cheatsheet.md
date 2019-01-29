@@ -1,6 +1,6 @@
 ## 0. Introduction
 
-An explanation of all methods available in HvlStatics. This page is designed to serve as a reference so users can get the most out of Ridhvl2. Learn how to configure static imports on [this page](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Workspace-Configuration#3-configuring-static-imports).
+An explanation of all methods available in [HvlStatics](https://github.com/osreboot/Ridhvl2/blob/master/src/com/osreboot/ridhvl2/HvlStatics.java). This page is designed to serve as a reference so users can get the most out of Ridhvl2. Learn how to configure static imports on [this page](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Workspace-Configuration#3-configuring-static-imports).
 
 # Polygon
 ***
