@@ -5,6 +5,35 @@ An explanation of all methods available in [HvlStatics](https://github.com/osreb
 # Polygon
 ***
 ### _hvlQuad(float x, float y, float xl, float yl)_
+
+Fetches an instance of `HvlPolygon` that corresponds to a right-angled quadrilateral (rectangle). In this case, the origin of the quad is centered in the upper-left corner (specified by arguments `x` and `y`). The arguments `xl` and `yl` represent the x-axis and y-axis lengths of the quad.
+
+_NOTE: This method returns a reference to an unstable instance. It is designed to be used directly inside `hvlDraw` calls, and should not be used elsewhere._
+
+<p align="center">
+  <img src="https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/CheatSheet_hvlQuad.png">
+</p>
+
+<details><summary>Example Code</summary>
+<p>
+
+```java
+...
+@Override
+public void update(float delta) {
+	// draws a magenta quad with upper-left vertex @ (10, 10) and bottom-right vertex at (266, 266)
+	hvlDraw(hvlQuad(10, 10, 256, 256), hvlColor(1f, 0f, 1f));
+
+	// draws a textured quad with upper-left vertex @ (0, 0) and bottom-right vertex at (1920, 1080)
+	// (this is a common way to handle drawing backgrounds)
+	hvlDraw(hvlQuad(0, 0, 1920, 1080), hvlTexture(1));
+}
+...
+```
+
+</details>
+<p>
+
 ***
 ### _hvlQuadc(float x, float y, float xl, float yl)_
 ***
