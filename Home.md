@@ -1,7 +1,7 @@
 # Introduction
 Welcome to Ridhvl2, the successor to Ridhvl(1) that's geared towards improved program readability and implementation efficiency.
 <p align="center">
-  <img src="https://github.com/osreboot/Ridhvl2/blob/master/res/RIDHVL2.png" width="384" height="384" alt="Ridhvl2">
+  <img src="https://github.com/osreboot/Ridhvl2-Wiki-Resources/blob/master/RIDHVL2.png" width="384" height="384" alt="Ridhvl2">
 </p>
 
 # Contents
