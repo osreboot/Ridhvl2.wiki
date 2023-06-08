@@ -1,3 +1,6 @@
+### ⚠️ IMPORTANT: Ridhvl2 has received major changes since this page was written! ⚠️
+_Most of this information is no longer accurate with respect to Ridhvl2's `master` branch. A new setup guide will be created when time allows. In the meantime (if you absolutely must use the old configuration) you can switch to the `legacy-lwjgl2` branch._
+
 ## 0. Introduction
 
 _The following page assumes Ridhvl2 has already been cloned and imported as a workspace project. Learn how to do that on [this page](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Workspace-Configuration)._
