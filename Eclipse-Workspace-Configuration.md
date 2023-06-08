@@ -1,3 +1,5 @@
+### ⚠️ IMPORTANT: Ridhvl2 has received major changes since this page was written. Most of this information is no longer accurate with respect to Ridhvl2's `master` branch. A new setup guide will be created when time allows. In the meantime (if you absolutely must use the old configuration) you can switch to the `legacy-lwjgl2` branch. ⚠️
+
 ## 0. Introduction
 
 In this wiki we'll show you the fundamentals of Ridhvl2 using Eclipse and Java 8. We're using Eclipse Neon for the images in this wiki, however other versions of Eclipse should work just fine.
