@@ -9,10 +9,10 @@ You'll need basic Java knowledge to use Ridhvl2. Anything project-specific will 
 
 ## Tutorials
 ***
-### [Eclipse Workspace Configuration](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Workspace-Configuration)
+### [Eclipse Workspace Configuration](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Workspace-Configuration) _⚠️ Outdated! Awaiting re-write..._
 Learn how to pull Ridhvl2 and set up the necessary static imports.
 ***
-### [Eclipse Project Configuration](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Project-Configuration)
+### [Eclipse Project Configuration](https://github.com/osreboot/Ridhvl2/wiki/Eclipse-Project-Configuration) _⚠️ Outdated! Awaiting re-write..._
 Learn how to update Ridhvl2 and create a project that implements Ridhvl2.
 ***
 ### [Drawing in Ridhvl2](https://github.com/osreboot/Ridhvl2/wiki/Drawing-in-Ridhvl2)
